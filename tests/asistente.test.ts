@@ -53,6 +53,13 @@ describe("respuestas", () => {
     expect(dividir(pregunta)).toHaveLength(2);
     expect(responder(indice, pregunta).citas.map((c) => c.fuenteId)).toEqual(expect.arrayContaining(["reglamento-academico", "becas"]));
   });
+  it.each(["cómo se pide", "cuánto tarda", "cuándo es", "qué cuesta", "cuáles son", "dónde es"])("separa la segunda duda: %s", (inicio) => {
+    expect(dividir(`¿Qué necesito para titularme y ${inicio} el título?`)).toHaveLength(2);
+  });
+  it("responde las dos partes del ejemplo de la portada", () => {
+    const ids = responder(indice, "¿Qué necesito para titularme y cuánto tarda el título?").citas.map((c) => c.fragmentoId);
+    expect(ids).toEqual(expect.arrayContaining(["titulacion-servicio-4-1", "titulacion-servicio-4-3"]));
+  });
   it("se abstiene si los documentos no lo dicen", () => {
     const r = responder(indice, "¿Hay alberca en la universidad?");
     expect(r).toMatchObject({ encontrada: false, citas: [] });

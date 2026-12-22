@@ -20,7 +20,7 @@ export function crearIndice(corpus: Corpus): Indice {
 /** Separa "¿Cuántas faltas puedo tener y cómo pido una beca?" en dos búsquedas. */
 export function dividir(pregunta: string): string[] {
   const partes = pregunta
-    .split(/\?\s*|\s+y\s+(?=(?:qu[eé]|c[oó]mo|cu[aá]l|cu[aá]nd|cu[aá]nt|d[oó]nde|si)\b)/i)
+    .split(/\?\s*|\s+y\s+(?=(?:qu[eé]|c[oó]mo|cu[aá]l(?:es)?|cu[aá]ndo|cu[aá]nt[oa]s?|d[oó]nde|si)\s)/i)
     .map((p) => p.replace(/[¿?]/g, "").trim())
     .filter((p) => terminos(p).length > 0);
   return partes.length > 1 ? partes.slice(0, 3) : [pregunta];
