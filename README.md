@@ -1,67 +1,67 @@
-# Pregúntale a Tolvanera
+# Pregúntale a Tolvanera (Ask Tolvanera)
 
-Un asistente que responde dudas de estudiantes con la cita exacta del reglamento. Si los documentos no lo dicen, lo admite.
+An assistant that answers students' questions with the exact citation from the regulations. If the documents don't say it, it admits so. The app and its documents are in Spanish.
 
-**La Universidad Tolvanera no existe.** Sus reglamentos, becas, planes de estudio y fechas se escribieron para esta demostración y no describen a ninguna institución real.
+**Universidad Tolvanera does not exist.** Its regulations, scholarships, study plans and dates were written for this demo and do not describe any real institution.
 
-**[Abrir la demo](https://preguntale-a-tolvanera.vercel.app)**
+**[Open the demo](https://preguntale-a-tolvanera.vercel.app)**
 
-![Respuesta con dos artículos del reglamento de becas subrayados](docs/respuesta.png)
+![Answer with two articles of the scholarship regulations highlighted](docs/respuesta.png)
 
-## Probarlo
+## Try it
 
-Necesitas Node 20.9 o posterior.
+You need Node 20.9 or later.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Abre http://localhost:3000. No hace falta ninguna clave ni base de datos.
+Open http://localhost:3000. No key or database is needed.
 
-## Cómo busca
+## How it searches
 
-1. **Planea.** Si la pregunta trae varias dudas, las separa.
-2. **Busca.** Ordena los 106 artículos con BM25, una medida de coincidencia de palabras.
-3. **Amplía.** Reconoce temas en lenguaje de estudiante ("troné", "me corren") y añade las palabras que usa el reglamento.
-4. **Sigue el grafo.** Si ningún artículo cubre la pregunta, revisa los que se citan entre sí y los del mismo tema.
-5. **Decide.** Cita los artículos que cubren la pregunta, o contesta que no encontró la respuesta.
+1. **Plan.** If the question contains several doubts, it splits them.
+2. **Search.** It ranks the 106 articles with BM25, a word-matching score.
+3. **Expand.** It recognizes topics in student slang ("troné" for failing, "me corren" for being expelled) and adds the words the regulations use.
+4. **Follow the graph.** If no article covers the question, it checks the ones that cite each other and those on the same topic.
+5. **Decide.** It cites the articles that cover the question, or replies that it did not find the answer.
 
-"Cómo lo busqué", debajo de cada respuesta, muestra estos pasos. Es una versión pequeña de GraphRAG y de RAG agéntico: los temas y sinónimos del grafo están escritos a mano en `lib/conceptos.ts`, no los extrae un modelo.
+"Cómo lo busqué" (how I searched), below each answer, shows these steps. It is a small version of GraphRAG and agentic RAG: the graph's topics and synonyms are written by hand in `lib/conceptos.ts`, not extracted by a model.
 
-## Modo con Claude (opcional)
+## Claude mode (optional)
 
-Con `ANTHROPIC_API_KEY`, Claude decide qué buscar y redacta la respuesta. **Cada pregunta se cobra a tu cuenta de Anthropic**, y la ruta no limita el número de peticiones: pon un tope de gasto antes de publicarla con clave.
+With `ANTHROPIC_API_KEY`, Claude decides what to search for and writes the answer. **Every question is charged to your Anthropic account**, and the route does not limit the number of requests: set a spending cap before publishing it with a key.
 
-El servidor descarta las citas a artículos que Claude no consultó. Si no queda ninguna válida, responde con las citas textuales. Copia `.env.example` a `.env.local` para configurarlo.
+The server discards citations to articles Claude did not consult. If no valid one remains, it answers with the verbatim citations. Copy `.env.example` to `.env.local` to configure it.
 
-Este modo está probado con un cliente simulado, no con la API real.
+This mode is tested with a simulated client, not with the real API.
 
-## Calidad
+## Quality
 
-`npm run evaluar` compara las respuestas con dos listas de preguntas:
+`npm run evaluar` compares the answers with two lists of questions:
 
-| Lista | Primera cita correcta | Artículo correcto entre las citas | Se abstuvo cuando debía |
+| List | First citation correct | Correct article among the citations | Abstained when it should |
 | --- | --- | --- | --- |
-| Desarrollo (73) | 55 de 58 | 58 de 58 | 15 de 15 |
-| Reserva (32) | 20 de 25 | 21 de 25 | 6 de 7 |
+| Development (73) | 55 of 58 | 58 of 58 | 15 of 15 |
+| Held-out (32) | 20 of 25 | 21 of 25 | 6 of 7 |
 
-La lista de desarrollo sirvió para ajustar el buscador, así que su resultado es optimista. La de reserva se acerca más a lo que verá una persona nueva, aunque hubo un ajuste general después de verla por primera vez (antes daba 19, 21 y 6). Los fallos vienen casi siempre de palabras que el grafo no conoce, como "club" por "grupo estudiantil".
+The development list was used to tune the search, so its result is optimistic. The held-out one is closer to what a new person will see, although there was one general adjustment after looking at it for the first time (before that it scored 19, 21 and 6). The failures almost always come from words the graph doesn't know, such as "club" for "grupo estudiantil" (student group).
 
-## Cambiar los documentos
+## Change the documents
 
-Edita los archivos de `documentos/` y ejecuta `npm run corpus`. Cada artículo empieza con `### 2.1 Título` y se convierte en una unidad citable.
+Edit the files in `documentos/` and run `npm run corpus`. Each article starts with `### 2.1 Título` and becomes a citable unit.
 
-## Comandos
+## Commands
 
-| Comando | Qué hace |
+| Command | What it does |
 | --- | --- |
-| `npm test` | Pruebas de documentos, citas, respuestas y API |
-| `npm run typecheck` | Revisión de tipos |
-| `npm run evaluar` | Mide la calidad de las respuestas |
-| `npm run corpus` | Reconstruye `data/corpus.json` |
-| `npm run build` | Compila para producción |
+| `npm test` | Tests for documents, citations, answers and API |
+| `npm run typecheck` | Type check |
+| `npm run evaluar` | Measures the quality of the answers |
+| `npm run corpus` | Rebuilds `data/corpus.json` |
+| `npm run build` | Builds for production |
 
-## Desplegar
+## Deploy
 
-Cada cambio en `main` se publica en Vercel. Para tu propia copia, [importa el repositorio](https://vercel.com/new) y acepta los valores por defecto. No necesita variables de entorno.
+Every change to `main` is published on Vercel. For your own copy, [import the repository](https://vercel.com/new) and accept the defaults. It needs no environment variables.
