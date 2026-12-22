@@ -4,6 +4,8 @@ Un asistente que responde dudas de estudiantes con la cita exacta del reglamento
 
 **La Universidad Tolvanera no existe.** Sus reglamentos, becas, planes de estudio y fechas se escribieron para esta demostración y no describen a ninguna institución real.
 
+**[Abrir la demo](https://preguntale-a-tolvanera.vercel.app)**
+
 ![Respuesta con dos artículos del reglamento de becas subrayados](docs/respuesta.png)
 
 ## Probarlo
@@ -62,4 +64,4 @@ Edita los archivos de `documentos/` y ejecuta `npm run corpus`. Cada artículo e
 
 ## Desplegar
 
-En Vercel, [importa el repositorio](https://vercel.com/new) y acepta los valores por defecto. No necesita variables de entorno.
+Cada cambio en `main` se publica en Vercel. Para tu propia copia, [importa el repositorio](https://vercel.com/new) y acepta los valores por defecto. No necesita variables de entorno.
