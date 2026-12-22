@@ -1,0 +1,1002 @@
+{
+ "fuentes": [
+  {
+   "id": "becas",
+   "titulo": "Reglamento de becas y apoyos económicos",
+   "tipo": "becas",
+   "vigencia": "Enero de 2027"
+  },
+  {
+   "id": "calendario-2027",
+   "titulo": "Calendario escolar 2027",
+   "tipo": "calendario",
+   "vigencia": "Enero a diciembre de 2027"
+  },
+  {
+   "id": "plan-administracion",
+   "titulo": "Plan de estudios: Administración",
+   "tipo": "plan de estudios",
+   "vigencia": "Plan 2025"
+  },
+  {
+   "id": "plan-computacion",
+   "titulo": "Plan de estudios: Ingeniería en Computación",
+   "tipo": "plan de estudios",
+   "vigencia": "Plan 2025"
+  },
+  {
+   "id": "reglamento-academico",
+   "titulo": "Reglamento académico de licenciatura",
+   "tipo": "reglamento",
+   "vigencia": "Enero de 2027"
+  },
+  {
+   "id": "titulacion-servicio",
+   "titulo": "Lineamientos de servicio social, prácticas y titulación",
+   "tipo": "proceso",
+   "vigencia": "Enero de 2027"
+  },
+  {
+   "id": "vida-estudiantil",
+   "titulo": "Guía de servicios e intercambio",
+   "tipo": "proceso",
+   "vigencia": "Enero de 2027"
+  }
+ ],
+ "fragmentos": [
+  {
+   "id": "becas-1-1",
+   "fuenteId": "becas",
+   "titulo": "Beca académica",
+   "capitulo": "Capítulo 1. Tipos de beca",
+   "texto": "La beca académica cubre de 20 % a 60 % de la colegiatura. Se otorga por promedio y por el resultado del examen de admisión. El promedio mínimo del bachillerato para solicitarla es 90.",
+   "ancla": "art-1-1",
+   "seccion": "Artículo 1.1"
+  },
+  {
+   "id": "becas-1-2",
+   "fuenteId": "becas",
+   "titulo": "Beca de necesidad económica",
+   "capitulo": "Capítulo 1. Tipos de beca",
+   "texto": "La beca de necesidad económica cubre hasta 80 % de la colegiatura. Se asigna con un estudio socioeconómico, que no tiene costo.",
+   "ancla": "art-1-2",
+   "seccion": "Artículo 1.2"
+  },
+  {
+   "id": "becas-1-3",
+   "fuenteId": "becas",
+   "titulo": "Beca deportiva y cultural",
+   "capitulo": "Capítulo 1. Tipos de beca",
+   "texto": "La beca deportiva y cultural cubre de 15 % a 50 % de la colegiatura a quienes forman parte de un equipo o grupo representativo. Exige participar en al menos 80 % de los entrenamientos o ensayos.",
+   "ancla": "art-1-3",
+   "seccion": "Artículo 1.3"
+  },
+  {
+   "id": "becas-1-4",
+   "fuenteId": "becas",
+   "titulo": "Beca Primera Generación",
+   "capitulo": "Capítulo 1. Tipos de beca",
+   "texto": "La beca Primera Generación cubre 90 % de la colegiatura y toda la inscripción a quien será la primera persona de su familia en estudiar una licenciatura. Se entregan 40 cada año.",
+   "ancla": "art-1-4",
+   "seccion": "Artículo 1.4"
+  },
+  {
+   "id": "becas-1-5",
+   "fuenteId": "becas",
+   "titulo": "Suma de becas",
+   "capitulo": "Capítulo 1. Tipos de beca",
+   "texto": "Dos becas pueden sumarse mientras el total no rebase 90 % de la colegiatura. La beca Primera Generación no se suma con otras.",
+   "ancla": "art-1-5",
+   "seccion": "Artículo 1.5"
+  },
+  {
+   "id": "becas-2-1",
+   "fuenteId": "becas",
+   "titulo": "Cómo solicitar una beca",
+   "capitulo": "Capítulo 2. Solicitud",
+   "texto": "La solicitud se llena en línea en el portal de becas. Se adjuntan el historial académico, una identificación, comprobantes de ingresos de los últimos tres meses y una carta de motivos de una página.",
+   "ancla": "art-2-1",
+   "seccion": "Artículo 2.1"
+  },
+  {
+   "id": "becas-2-2",
+   "fuenteId": "becas",
+   "titulo": "Fechas de solicitud",
+   "capitulo": "Capítulo 2. Solicitud",
+   "texto": "Las convocatorias de becas abren dos veces al año, en las fechas que marca el calendario escolar. Los resultados se publican cuatro semanas después del cierre.",
+   "ancla": "art-2-2",
+   "seccion": "Artículo 2.2"
+  },
+  {
+   "id": "becas-2-3",
+   "fuenteId": "becas",
+   "titulo": "Solicitudes de estudiantes inscritos",
+   "capitulo": "Capítulo 2. Solicitud",
+   "texto": "Quien ya estudia en la universidad puede solicitar una beca o pedir que aumente la suya si ha terminado al menos un semestre y tiene un promedio acumulado de 85 o más.",
+   "ancla": "art-2-3",
+   "seccion": "Artículo 2.3"
+  },
+  {
+   "id": "becas-3-1",
+   "fuenteId": "becas",
+   "titulo": "Requisitos para renovar",
+   "capitulo": "Capítulo 3. Cómo conservar la beca",
+   "texto": "La beca se renueva cada semestre de forma automática a quien mantenga el promedio mínimo de su tipo de beca, no repruebe materias, curse al menos 40 créditos y cumpla el servicio becario.",
+   "ancla": "art-3-1",
+   "seccion": "Artículo 3.1"
+  },
+  {
+   "id": "becas-3-2",
+   "fuenteId": "becas",
+   "titulo": "Promedio mínimo por tipo de beca",
+   "capitulo": "Capítulo 3. Cómo conservar la beca",
+   "texto": "El promedio semestral mínimo es de 85 para la beca académica, de 78 para la de necesidad económica, de 75 para la deportiva y cultural y de 80 para la beca Primera Generación.",
+   "ancla": "art-3-2",
+   "seccion": "Artículo 3.2"
+  },
+  {
+   "id": "becas-3-3",
+   "fuenteId": "becas",
+   "titulo": "Semestre de gracia",
+   "capitulo": "Capítulo 3. Cómo conservar la beca",
+   "texto": "Quien no alcance el promedio o repruebe una materia conserva la beca un semestre más, llamado de gracia. Si en ese semestre no cumple los requisitos del artículo 3.1, pierde la beca. El semestre de gracia se concede una sola vez.",
+   "ancla": "art-3-3",
+   "seccion": "Artículo 3.3"
+  },
+  {
+   "id": "becas-3-4",
+   "fuenteId": "becas",
+   "titulo": "Pérdida inmediata",
+   "capitulo": "Capítulo 3. Cómo conservar la beca",
+   "texto": "La beca se pierde de inmediato, sin semestre de gracia, por entregar documentos falsos o por una segunda falta a la integridad académica.",
+   "ancla": "art-3-4",
+   "seccion": "Artículo 3.4"
+  },
+  {
+   "id": "becas-3-5",
+   "fuenteId": "becas",
+   "titulo": "Beca durante una baja temporal",
+   "capitulo": "Capítulo 3. Cómo conservar la beca",
+   "texto": "La beca se conserva durante una baja temporal de un semestre. Si la baja dura dos semestres, hay que solicitarla de nuevo.",
+   "ancla": "art-3-5",
+   "seccion": "Artículo 3.5"
+  },
+  {
+   "id": "becas-4-1",
+   "fuenteId": "becas",
+   "titulo": "Horas de servicio becario",
+   "capitulo": "Capítulo 4. Servicio becario",
+   "texto": "Quien tenga una beca de 40 % o más presta servicio becario: 60 horas por semestre. Las becas menores de 40 % no lo requieren. El primer semestre de la carrera está exento.",
+   "ancla": "art-4-1",
+   "seccion": "Artículo 4.1"
+  },
+  {
+   "id": "becas-4-2",
+   "fuenteId": "becas",
+   "titulo": "Horas pendientes",
+   "capitulo": "Capítulo 4. Servicio becario",
+   "texto": "Las horas que falten se suman al semestre siguiente. Quien acumule más de 60 horas pendientes no puede renovar la beca hasta cumplirlas.",
+   "ancla": "art-4-2",
+   "seccion": "Artículo 4.2"
+  },
+  {
+   "id": "becas-5-1",
+   "fuenteId": "becas",
+   "titulo": "Crédito educativo",
+   "capitulo": "Capítulo 5. Otros apoyos",
+   "texto": "El crédito educativo financia hasta 50 % de la colegiatura con una tasa fija de 6 % anual. Se empieza a pagar seis meses después de terminar la carrera, en un plazo de hasta ocho años. Necesita un aval.",
+   "ancla": "art-5-1",
+   "seccion": "Artículo 5.1"
+  },
+  {
+   "id": "becas-5-2",
+   "fuenteId": "becas",
+   "titulo": "Fondo de emergencia",
+   "capitulo": "Capítulo 5. Otros apoyos",
+   "texto": "El fondo de emergencia da un apoyo único de hasta 12,000 pesos a quien enfrente una pérdida de empleo familiar, una enfermedad grave o un desastre. Se solicita en Bienestar Estudiantil, que responde en cinco días hábiles.",
+   "ancla": "art-5-2",
+   "seccion": "Artículo 5.2"
+  },
+  {
+   "id": "becas-5-3",
+   "fuenteId": "becas",
+   "titulo": "Apoyo de transporte y comida",
+   "capitulo": "Capítulo 5. Otros apoyos",
+   "texto": "Quien tenga beca de necesidad económica puede pedir además 20 comidas al mes en la cafetería y transporte universitario gratuito.",
+   "ancla": "art-5-3",
+   "seccion": "Artículo 5.3"
+  },
+  {
+   "id": "calendario-2027-p1",
+   "fuenteId": "calendario-2027",
+   "titulo": "Inscripciones de primavera",
+   "capitulo": "Semestre de primavera 2027",
+   "texto": "El periodo ordinario de inscripciones de primavera va del 11 al 22 de enero de 2027. El periodo extemporáneo va del 25 al 29 de enero.",
+   "ancla": "art-p1",
+   "seccion": "Apartado P1"
+  },
+  {
+   "id": "calendario-2027-p2",
+   "fuenteId": "calendario-2027",
+   "titulo": "Inicio de clases de primavera",
+   "capitulo": "Semestre de primavera 2027",
+   "texto": "Las clases del semestre de primavera empiezan el lunes 8 de febrero de 2027.",
+   "ancla": "art-p2",
+   "seccion": "Apartado P2"
+  },
+  {
+   "id": "calendario-2027-p3",
+   "fuenteId": "calendario-2027",
+   "titulo": "Días de descanso de primavera",
+   "capitulo": "Semestre de primavera 2027",
+   "texto": "No hay clases el lunes 15 de marzo de 2027. Las vacaciones de Semana Santa van del 22 de marzo al 2 de abril.",
+   "ancla": "art-p3",
+   "seccion": "Apartado P3"
+  },
+  {
+   "id": "calendario-2027-p4",
+   "fuenteId": "calendario-2027",
+   "titulo": "Evaluaciones parciales de primavera",
+   "capitulo": "Semestre de primavera 2027",
+   "texto": "Las primeras evaluaciones parciales de primavera son del 8 al 12 de marzo de 2027. Las segundas son del 26 al 30 de abril.",
+   "ancla": "art-p4",
+   "seccion": "Apartado P4"
+  },
+  {
+   "id": "calendario-2027-p5",
+   "fuenteId": "calendario-2027",
+   "titulo": "Último día para dar de baja una materia en primavera",
+   "capitulo": "Semestre de primavera 2027",
+   "texto": "El último día para dar de baja una materia en primavera es el viernes 30 de abril de 2027, semana 10 del semestre.",
+   "ancla": "art-p5",
+   "seccion": "Apartado P5"
+  },
+  {
+   "id": "calendario-2027-p6",
+   "fuenteId": "calendario-2027",
+   "titulo": "Fin de clases y exámenes finales de primavera",
+   "capitulo": "Semestre de primavera 2027",
+   "texto": "Las clases de primavera terminan el viernes 4 de junio de 2027. Los exámenes finales son del 7 al 16 de junio.",
+   "ancla": "art-p6",
+   "seccion": "Apartado P6"
+  },
+  {
+   "id": "calendario-2027-p7",
+   "fuenteId": "calendario-2027",
+   "titulo": "Exámenes extraordinarios de primavera",
+   "capitulo": "Semestre de primavera 2027",
+   "texto": "Los exámenes extraordinarios de primavera son del 23 al 25 de junio de 2027.",
+   "ancla": "art-p7",
+   "seccion": "Apartado P7"
+  },
+  {
+   "id": "calendario-2027-v1",
+   "fuenteId": "calendario-2027",
+   "titulo": "Cursos de verano",
+   "capitulo": "Verano 2027",
+   "texto": "Los cursos de verano van del 28 de junio al 30 de julio de 2027. Se pueden inscribir hasta 16 créditos.",
+   "ancla": "art-v1",
+   "seccion": "Apartado V1"
+  },
+  {
+   "id": "calendario-2027-o1",
+   "fuenteId": "calendario-2027",
+   "titulo": "Inscripciones de otoño",
+   "capitulo": "Semestre de otoño 2027",
+   "texto": "El periodo ordinario de inscripciones de otoño va del 12 al 23 de julio de 2027. El periodo extemporáneo va del 26 al 30 de julio.",
+   "ancla": "art-o1",
+   "seccion": "Apartado O1"
+  },
+  {
+   "id": "calendario-2027-o2",
+   "fuenteId": "calendario-2027",
+   "titulo": "Inicio de clases de otoño",
+   "capitulo": "Semestre de otoño 2027",
+   "texto": "Las clases del semestre de otoño empiezan el lunes 9 de agosto de 2027.",
+   "ancla": "art-o2",
+   "seccion": "Apartado O2"
+  },
+  {
+   "id": "calendario-2027-o3",
+   "fuenteId": "calendario-2027",
+   "titulo": "Días de descanso de otoño",
+   "capitulo": "Semestre de otoño 2027",
+   "texto": "No hay clases el jueves 16 de septiembre, el martes 2 de noviembre ni el lunes 15 de noviembre de 2027.",
+   "ancla": "art-o3",
+   "seccion": "Apartado O3"
+  },
+  {
+   "id": "calendario-2027-o4",
+   "fuenteId": "calendario-2027",
+   "titulo": "Evaluaciones parciales de otoño",
+   "capitulo": "Semestre de otoño 2027",
+   "texto": "Las primeras evaluaciones parciales de otoño son del 6 al 10 de septiembre de 2027. Las segundas son del 11 al 15 de octubre.",
+   "ancla": "art-o4",
+   "seccion": "Apartado O4"
+  },
+  {
+   "id": "calendario-2027-o5",
+   "fuenteId": "calendario-2027",
+   "titulo": "Último día para dar de baja una materia en otoño",
+   "capitulo": "Semestre de otoño 2027",
+   "texto": "El último día para dar de baja una materia en otoño es el viernes 15 de octubre de 2027, semana 10 del semestre.",
+   "ancla": "art-o5",
+   "seccion": "Apartado O5"
+  },
+  {
+   "id": "calendario-2027-o6",
+   "fuenteId": "calendario-2027",
+   "titulo": "Fin de clases y exámenes finales de otoño",
+   "capitulo": "Semestre de otoño 2027",
+   "texto": "Las clases de otoño terminan el viernes 26 de noviembre de 2027. Los exámenes finales son del 29 de noviembre al 8 de diciembre.",
+   "ancla": "art-o6",
+   "seccion": "Apartado O6"
+  },
+  {
+   "id": "calendario-2027-o7",
+   "fuenteId": "calendario-2027",
+   "titulo": "Exámenes extraordinarios de otoño",
+   "capitulo": "Semestre de otoño 2027",
+   "texto": "Los exámenes extraordinarios de otoño son del 13 al 15 de diciembre de 2027.",
+   "ancla": "art-o7",
+   "seccion": "Apartado O7"
+  },
+  {
+   "id": "calendario-2027-c1",
+   "fuenteId": "calendario-2027",
+   "titulo": "Convocatorias de becas",
+   "capitulo": "Convocatorias y ceremonias",
+   "texto": "La convocatoria de becas para otoño está abierta del 5 al 30 de abril de 2027. La convocatoria para primavera de 2028 está abierta del 4 al 29 de octubre.",
+   "ancla": "art-c1",
+   "seccion": "Apartado C1"
+  },
+  {
+   "id": "calendario-2027-c2",
+   "fuenteId": "calendario-2027",
+   "titulo": "Ceremonias de graduación",
+   "capitulo": "Convocatorias y ceremonias",
+   "texto": "Las ceremonias de graduación son el sábado 26 de junio y el sábado 18 de diciembre de 2027.",
+   "ancla": "art-c2",
+   "seccion": "Apartado C2"
+  },
+  {
+   "id": "plan-administracion-g1",
+   "fuenteId": "plan-administracion",
+   "titulo": "Duración y créditos de Administración",
+   "capitulo": "Datos generales",
+   "texto": "La licenciatura en Administración dura ocho semestres y tiene 360 créditos: 304 obligatorios y 56 optativos.",
+   "ancla": "art-g1",
+   "seccion": "Apartado G1"
+  },
+  {
+   "id": "plan-administracion-s1",
+   "fuenteId": "plan-administracion",
+   "titulo": "Primer año de Administración",
+   "capitulo": "Materias por semestre",
+   "texto": "En el primer semestre se cursan Fundamentos de Administración, Contabilidad I, Matemáticas para Negocios, Comunicación Escrita, Economía I y Derecho Mercantil. En el segundo, Contabilidad II, Economía II, Estadística, Comportamiento Organizacional, Ética y Hojas de Cálculo Avanzadas.",
+   "ancla": "art-s1",
+   "seccion": "Apartado S1"
+  },
+  {
+   "id": "plan-administracion-s2",
+   "fuenteId": "plan-administracion",
+   "titulo": "Segundo año de Administración",
+   "capitulo": "Materias por semestre",
+   "texto": "En el tercer semestre se cursan Mercadotecnia, Finanzas I, Costos, Capital Humano e Investigación de Mercados. En el cuarto, Finanzas II, Operaciones, Derecho Laboral, Analítica de Negocios y una optativa. Finanzas II requiere Finanzas I.",
+   "ancla": "art-s2",
+   "seccion": "Apartado S2"
+  },
+  {
+   "id": "plan-administracion-s3",
+   "fuenteId": "plan-administracion",
+   "titulo": "Tercer año de Administración",
+   "capitulo": "Materias por semestre",
+   "texto": "En el quinto semestre se cursan Estrategia, Logística, Impuestos, Negociación y una optativa. En el sexto, Comercio Internacional, Gestión de Proyectos, Empresas Familiares y dos optativas.",
+   "ancla": "art-s3",
+   "seccion": "Apartado S3"
+  },
+  {
+   "id": "plan-administracion-s4",
+   "fuenteId": "plan-administracion",
+   "titulo": "Cuarto año de Administración",
+   "capitulo": "Materias por semestre",
+   "texto": "El séptimo semestre incluye Simulación de Negocios, Consultoría y tres optativas. El octavo semestre es un bloque de prácticas, intercambio o proyecto de emprendimiento.",
+   "ancla": "art-s4",
+   "seccion": "Apartado S4"
+  },
+  {
+   "id": "plan-computacion-g1",
+   "fuenteId": "plan-computacion",
+   "titulo": "Duración y créditos de Ingeniería en Computación",
+   "capitulo": "Datos generales",
+   "texto": "Ingeniería en Computación dura ocho semestres y tiene 384 créditos: 336 obligatorios y 48 optativos.",
+   "ancla": "art-g1",
+   "seccion": "Apartado G1"
+  },
+  {
+   "id": "plan-computacion-s1",
+   "fuenteId": "plan-computacion",
+   "titulo": "Primer semestre de Ingeniería en Computación",
+   "capitulo": "Materias por semestre",
+   "texto": "Las materias del primer semestre son Cálculo I, Álgebra Lineal, Fundamentos de Programación, Matemáticas Discretas, Comunicación Escrita y Taller de Ingeniería.",
+   "ancla": "art-s1",
+   "seccion": "Apartado S1"
+  },
+  {
+   "id": "plan-computacion-s2",
+   "fuenteId": "plan-computacion",
+   "titulo": "Segundo semestre de Ingeniería en Computación",
+   "capitulo": "Materias por semestre",
+   "texto": "Las materias del segundo semestre son Cálculo II, Física I, Programación Orientada a Objetos, Lógica Digital, Probabilidad y Ética. Programación Orientada a Objetos requiere Fundamentos de Programación.",
+   "ancla": "art-s2",
+   "seccion": "Apartado S2"
+  },
+  {
+   "id": "plan-computacion-s3",
+   "fuenteId": "plan-computacion",
+   "titulo": "Tercer semestre de Ingeniería en Computación",
+   "capitulo": "Materias por semestre",
+   "texto": "Las materias del tercer semestre son Estructuras de Datos, Ecuaciones Diferenciales, Arquitectura de Computadoras, Estadística, Bases de Datos I y Economía. Estructuras de Datos requiere Programación Orientada a Objetos y Matemáticas Discretas.",
+   "ancla": "art-s3",
+   "seccion": "Apartado S3"
+  },
+  {
+   "id": "plan-computacion-s4",
+   "fuenteId": "plan-computacion",
+   "titulo": "Cuarto semestre de Ingeniería en Computación",
+   "capitulo": "Materias por semestre",
+   "texto": "Las materias del cuarto semestre son Análisis de Algoritmos, Sistemas Operativos, Bases de Datos II, Métodos Numéricos, Ingeniería de Software I y Redes I. Análisis de Algoritmos requiere Estructuras de Datos.",
+   "ancla": "art-s4",
+   "seccion": "Apartado S4"
+  },
+  {
+   "id": "plan-computacion-s5",
+   "fuenteId": "plan-computacion",
+   "titulo": "Quinto semestre de Ingeniería en Computación",
+   "capitulo": "Materias por semestre",
+   "texto": "Las materias del quinto semestre son Inteligencia Artificial, Compiladores, Ingeniería de Software II, Redes II, Interacción Humano-Computadora y una optativa. Inteligencia Artificial requiere Análisis de Algoritmos y Estadística.",
+   "ancla": "art-s5",
+   "seccion": "Apartado S5"
+  },
+  {
+   "id": "plan-computacion-s6",
+   "fuenteId": "plan-computacion",
+   "titulo": "Sexto semestre de Ingeniería en Computación",
+   "capitulo": "Materias por semestre",
+   "texto": "Las materias del sexto semestre son Aprendizaje Automático, Seguridad Informática, Cómputo en la Nube, Sistemas Distribuidos y dos optativas. Aprendizaje Automático requiere Inteligencia Artificial.",
+   "ancla": "art-s6",
+   "seccion": "Apartado S6"
+  },
+  {
+   "id": "plan-computacion-s7",
+   "fuenteId": "plan-computacion",
+   "titulo": "Séptimo semestre de Ingeniería en Computación",
+   "capitulo": "Materias por semestre",
+   "texto": "Las materias del séptimo semestre son Proyecto Terminal I, Gestión de Proyectos, Derecho Informático y tres optativas.",
+   "ancla": "art-s7",
+   "seccion": "Apartado S7"
+  },
+  {
+   "id": "plan-computacion-s8",
+   "fuenteId": "plan-computacion",
+   "titulo": "Octavo semestre de Ingeniería en Computación",
+   "capitulo": "Materias por semestre",
+   "texto": "El octavo semestre incluye Proyecto Terminal II, Emprendimiento y un bloque de prácticas o intercambio.",
+   "ancla": "art-s8",
+   "seccion": "Apartado S8"
+  },
+  {
+   "id": "reglamento-academico-1-1",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Periodos de inscripción",
+   "capitulo": "Capítulo 1. Inscripción y carga académica",
+   "texto": "La inscripción se hace en línea en las fechas que marca el calendario escolar. Quien no se inscriba en el periodo ordinario puede hacerlo en el periodo extemporáneo, con un recargo de 850 pesos.",
+   "ancla": "art-1-1",
+   "seccion": "Artículo 1.1"
+  },
+  {
+   "id": "reglamento-academico-1-2",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Carga normal",
+   "capitulo": "Capítulo 1. Inscripción y carga académica",
+   "texto": "La carga normal es de 48 créditos por semestre, que equivalen a seis materias. La carga mínima para conservar la calidad de estudiante de tiempo completo es de 32 créditos.",
+   "ancla": "art-1-2",
+   "seccion": "Artículo 1.2"
+  },
+  {
+   "id": "reglamento-academico-1-3",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Sobrecarga",
+   "capitulo": "Capítulo 1. Inscripción y carga académica",
+   "texto": "Puede inscribir hasta 60 créditos quien tenga un promedio acumulado de 88 o más y no haya reprobado materias en el semestre anterior. La autorización la da la dirección de carrera.",
+   "ancla": "art-1-3",
+   "seccion": "Artículo 1.3"
+  },
+  {
+   "id": "reglamento-academico-1-4",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Materias con requisitos",
+   "capitulo": "Capítulo 1. Inscripción y carga académica",
+   "texto": "No se puede inscribir una materia sin haber aprobado sus requisitos previos. La dirección de carrera puede autorizar que ambas se cursen a la vez una sola vez en toda la licenciatura.",
+   "ancla": "art-1-4",
+   "seccion": "Artículo 1.4"
+  },
+  {
+   "id": "reglamento-academico-1-5",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Adeudos",
+   "capitulo": "Capítulo 1. Inscripción y carga académica",
+   "texto": "Quien tenga colegiaturas o multas de biblioteca pendientes no puede inscribirse hasta liquidarlas o firmar un convenio de pago con Tesorería.",
+   "ancla": "art-1-5",
+   "seccion": "Artículo 1.5"
+  },
+  {
+   "id": "reglamento-academico-2-1",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Límite de faltas",
+   "capitulo": "Capítulo 2. Asistencia",
+   "texto": "El límite de faltas en un semestre es el doble de las sesiones semanales de la materia, más una. En una materia de tres sesiones por semana se permiten hasta siete faltas.",
+   "ancla": "art-2-1",
+   "seccion": "Artículo 2.1"
+  },
+  {
+   "id": "reglamento-academico-2-2",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Consecuencia de exceder el límite",
+   "capitulo": "Capítulo 2. Asistencia",
+   "texto": "Quien rebase el límite de faltas pierde el derecho al examen final y recibe la calificación SD, sin derecho, que cuenta como materia reprobada.",
+   "ancla": "art-2-2",
+   "seccion": "Artículo 2.2"
+  },
+  {
+   "id": "reglamento-academico-2-3",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Retardos",
+   "capitulo": "Capítulo 2. Asistencia",
+   "texto": "Llegar entre 10 y 20 minutos tarde cuenta como retardo. Tres retardos equivalen a una falta. Después de 20 minutos se registra falta.",
+   "ancla": "art-2-3",
+   "seccion": "Artículo 2.3"
+  },
+  {
+   "id": "reglamento-academico-2-4",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Faltas justificadas",
+   "capitulo": "Capítulo 2. Asistencia",
+   "texto": "Se justifican las faltas por enfermedad con comprobante médico, por fallecimiento de un familiar directo y por representar a la universidad. El comprobante se entrega en Servicios Escolares dentro de los cinco días hábiles posteriores al regreso. Una falta justificada no cuenta para el límite del artículo 2.1.",
+   "ancla": "art-2-4",
+   "seccion": "Artículo 2.4"
+  },
+  {
+   "id": "reglamento-academico-2-5",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Maternidad, paternidad y cuidados",
+   "capitulo": "Capítulo 2. Asistencia",
+   "texto": "Quien vaya a tener o adoptar una hija o un hijo puede ausentarse hasta seis semanas sin que se le registren faltas. Acuerda con cada docente un plan de trabajo por escrito.",
+   "ancla": "art-2-5",
+   "seccion": "Artículo 2.5"
+  },
+  {
+   "id": "reglamento-academico-3-1",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Escala",
+   "capitulo": "Capítulo 3. Evaluación y calificaciones",
+   "texto": "Las calificaciones van de 0 a 100 en números enteros. La calificación mínima aprobatoria es 70.",
+   "ancla": "art-3-1",
+   "seccion": "Artículo 3.1"
+  },
+  {
+   "id": "reglamento-academico-3-2",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Composición de la calificación final",
+   "capitulo": "Capítulo 3. Evaluación y calificaciones",
+   "texto": "La calificación final se integra con dos evaluaciones parciales, que valen 25 % cada una, un examen o proyecto final de 30 % y las actividades del curso, que valen el 20 % restante.",
+   "ancla": "art-3-2",
+   "seccion": "Artículo 3.2"
+  },
+  {
+   "id": "reglamento-academico-3-3",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Exención del examen final",
+   "capitulo": "Capítulo 3. Evaluación y calificaciones",
+   "texto": "El docente puede exentar del examen final a quien tenga un promedio de 95 o más en las evaluaciones parciales y no haya superado la mitad del límite de faltas.",
+   "ancla": "art-3-3",
+   "seccion": "Artículo 3.3"
+  },
+  {
+   "id": "reglamento-academico-3-4",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Examen extraordinario",
+   "capitulo": "Capítulo 3. Evaluación y calificaciones",
+   "texto": "Quien repruebe una materia con calificación de 50 a 69 puede presentar un examen extraordinario. Cuesta 620 pesos, se presenta en las fechas del calendario escolar y la calificación máxima que se asienta es 80. Solo se permite un extraordinario por materia. No procede cuando la calificación es SD.",
+   "ancla": "art-3-4",
+   "seccion": "Artículo 3.4"
+  },
+  {
+   "id": "reglamento-academico-3-5",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Revisión de calificación",
+   "capitulo": "Capítulo 3. Evaluación y calificaciones",
+   "texto": "Quien no esté de acuerdo con su calificación final puede pedir una revisión en Servicios Escolares dentro de los cinco días hábiles siguientes a su publicación. Primero revisa el docente. Si el desacuerdo sigue, resuelve un comité de tres docentes en un máximo de diez días hábiles, y su decisión es definitiva.",
+   "ancla": "art-3-5",
+   "seccion": "Artículo 3.5"
+  },
+  {
+   "id": "reglamento-academico-3-6",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Examen fuera de fecha",
+   "capitulo": "Capítulo 3. Evaluación y calificaciones",
+   "texto": "Quien falte a un examen por una causa justificada del artículo 2.4 tiene derecho a presentarlo en otra fecha, que se acuerda con el docente dentro de los diez días hábiles siguientes.",
+   "ancla": "art-3-6",
+   "seccion": "Artículo 3.6"
+  },
+  {
+   "id": "reglamento-academico-4-1",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Baja de una materia",
+   "capitulo": "Capítulo 4. Bajas y permanencia",
+   "texto": "Se puede dar de baja una materia hasta el viernes de la semana 10 del semestre. El trámite se hace en línea, la materia aparece en el historial como BM y no afecta el promedio.",
+   "ancla": "art-4-1",
+   "seccion": "Artículo 4.1"
+  },
+  {
+   "id": "reglamento-academico-4-2",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Límite de bajas de materia",
+   "capitulo": "Capítulo 4. Bajas y permanencia",
+   "texto": "Cada estudiante puede dar de baja hasta cuatro materias en toda la licenciatura, sin bajar de la carga mínima del artículo 1.2, salvo autorización de la dirección de carrera.",
+   "ancla": "art-4-2",
+   "seccion": "Artículo 4.2"
+  },
+  {
+   "id": "reglamento-academico-4-3",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Baja temporal",
+   "capitulo": "Capítulo 4. Bajas y permanencia",
+   "texto": "Es posible suspender los estudios hasta por dos semestres, seguidos o separados. La solicitud se entrega en Servicios Escolares antes de la semana 6. El lugar en la carrera se conserva durante ese tiempo.",
+   "ancla": "art-4-3",
+   "seccion": "Artículo 4.3"
+  },
+  {
+   "id": "reglamento-academico-4-4",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Oportunidades para aprobar",
+   "capitulo": "Capítulo 4. Bajas y permanencia",
+   "texto": "Una materia puede cursarse hasta tres veces. Quien repruebe por tercera vez la misma materia causa baja definitiva de la carrera.",
+   "ancla": "art-4-4",
+   "seccion": "Artículo 4.4"
+  },
+  {
+   "id": "reglamento-academico-4-5",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Condición de seguimiento",
+   "capitulo": "Capítulo 4. Bajas y permanencia",
+   "texto": "Entra en condición de seguimiento quien repruebe tres o más materias en un semestre o tenga un promedio acumulado menor de 70. Durante el seguimiento la carga máxima es de 32 créditos y es obligatorio asistir a tutoría cada dos semanas.",
+   "ancla": "art-4-5",
+   "seccion": "Artículo 4.5"
+  },
+  {
+   "id": "reglamento-academico-4-6",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Baja por bajo rendimiento",
+   "capitulo": "Capítulo 4. Bajas y permanencia",
+   "texto": "Causa baja de la universidad quien pase dos semestres seguidos en condición de seguimiento sin cumplir los requisitos para salir de ella. Puede solicitar su reingreso después de un año, una sola vez.",
+   "ancla": "art-4-6",
+   "seccion": "Artículo 4.6"
+  },
+  {
+   "id": "reglamento-academico-4-7",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Salida de la condición de seguimiento",
+   "capitulo": "Capítulo 4. Bajas y permanencia",
+   "texto": "Se sale de la condición de seguimiento al terminar un semestre sin materias reprobadas y con un promedio acumulado de 70 o más.",
+   "ancla": "art-4-7",
+   "seccion": "Artículo 4.7"
+  },
+  {
+   "id": "reglamento-academico-5-1",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Qué se considera una falta",
+   "capitulo": "Capítulo 5. Integridad académica",
+   "texto": "Son faltas a la integridad académica copiar en un examen, presentar como propio el trabajo de otra persona, inventar datos, entregar el mismo trabajo en dos materias sin permiso y pagar para que alguien más haga una actividad.",
+   "ancla": "art-5-1",
+   "seccion": "Artículo 5.1"
+  },
+  {
+   "id": "reglamento-academico-5-2",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Uso de inteligencia artificial",
+   "capitulo": "Capítulo 5. Integridad académica",
+   "texto": "Se permite usar herramientas de inteligencia artificial cuando el docente lo autorice en el programa del curso. Quien las use debe declarar cuál usó y para qué. Usarlas sin autorización o sin declararlo se trata como plagio.",
+   "ancla": "art-5-2",
+   "seccion": "Artículo 5.2"
+  },
+  {
+   "id": "reglamento-academico-5-3",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Sanciones",
+   "capitulo": "Capítulo 5. Integridad académica",
+   "texto": "La primera falta a la integridad se sanciona con cero en la actividad y queda registrada. La segunda se sanciona con calificación reprobatoria en la materia. La tercera causa baja definitiva de la universidad.",
+   "ancla": "art-5-3",
+   "seccion": "Artículo 5.3"
+  },
+  {
+   "id": "reglamento-academico-5-4",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Derecho de audiencia",
+   "capitulo": "Capítulo 5. Integridad académica",
+   "texto": "Antes de cualquier sanción, la persona señalada tiene derecho a conocer las pruebas y a presentar su versión ante el Comité de Integridad. Puede apelar la decisión ante la Rectoría dentro de los siete días hábiles siguientes.",
+   "ancla": "art-5-4",
+   "seccion": "Artículo 5.4"
+  },
+  {
+   "id": "reglamento-academico-6-1",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Cambio de carrera",
+   "capitulo": "Capítulo 6. Cambios de carrera y equivalencias",
+   "texto": "Se puede cambiar de carrera hasta dos veces, siempre que falte al menos la mitad de los créditos de la nueva carrera. La solicitud se entrega antes de la semana 12 y se aplica al semestre siguiente.",
+   "ancla": "art-6-1",
+   "seccion": "Artículo 6.1"
+  },
+  {
+   "id": "reglamento-academico-6-2",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Materias de otra universidad",
+   "capitulo": "Capítulo 6. Cambios de carrera y equivalencias",
+   "texto": "Se reconocen hasta el 40 % de los créditos de la carrera a quien viene de otra universidad. Solo son equivalentes las materias aprobadas con 80 o más y con un contenido que coincida al menos en 75 %.",
+   "ancla": "art-6-2",
+   "seccion": "Artículo 6.2"
+  },
+  {
+   "id": "reglamento-academico-6-3",
+   "fuenteId": "reglamento-academico",
+   "titulo": "Doble titulación interna",
+   "capitulo": "Capítulo 6. Cambios de carrera y equivalencias",
+   "texto": "Quien tenga un promedio acumulado de 90 o más puede cursar una segunda carrera de forma simultánea a partir del cuarto semestre.",
+   "ancla": "art-6-3",
+   "seccion": "Artículo 6.3"
+  },
+  {
+   "id": "titulacion-servicio-1-1",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Duración del servicio social",
+   "capitulo": "Capítulo 1. Servicio social",
+   "texto": "El servicio social es obligatorio y dura 480 horas. Se cumple en un mínimo de seis meses y un máximo de dos años.",
+   "ancla": "art-1-1",
+   "seccion": "Artículo 1.1"
+  },
+  {
+   "id": "titulacion-servicio-1-2",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Cuándo empezar el servicio social",
+   "capitulo": "Capítulo 1. Servicio social",
+   "texto": "Se puede empezar el servicio social al completar 60 % de los créditos de la carrera y después de tomar el taller de inducción, que dura cuatro horas.",
+   "ancla": "art-1-2",
+   "seccion": "Artículo 1.2"
+  },
+  {
+   "id": "titulacion-servicio-1-3",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Dónde hacer el servicio social",
+   "capitulo": "Capítulo 1. Servicio social",
+   "texto": "El servicio social se hace en organizaciones civiles, escuelas públicas, hospitales y dependencias de gobierno que tengan convenio con la universidad. No se puede hacer en una empresa con fines de lucro ni en un negocio familiar.",
+   "ancla": "art-1-3",
+   "seccion": "Artículo 1.3"
+  },
+  {
+   "id": "titulacion-servicio-1-4",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Liberación del servicio social",
+   "capitulo": "Capítulo 1. Servicio social",
+   "texto": "Para liberar el servicio social se entregan dos reportes parciales, un reporte final y la carta de término de la organización. La constancia tarda 15 días hábiles.",
+   "ancla": "art-1-4",
+   "seccion": "Artículo 1.4"
+  },
+  {
+   "id": "titulacion-servicio-1-5",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Diferencia con el servicio becario",
+   "capitulo": "Capítulo 1. Servicio social",
+   "texto": "Las horas de servicio becario no cuentan como servicio social.",
+   "ancla": "art-1-5",
+   "seccion": "Artículo 1.5"
+  },
+  {
+   "id": "titulacion-servicio-2-1",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Requisito de prácticas",
+   "capitulo": "Capítulo 2. Prácticas profesionales",
+   "texto": "Las prácticas profesionales son obligatorias y suman 320 horas. Pueden empezar a partir del sexto semestre, con un promedio acumulado de 75 o más.",
+   "ancla": "art-2-1",
+   "seccion": "Artículo 2.1"
+  },
+  {
+   "id": "titulacion-servicio-2-2",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Pago de las prácticas",
+   "capitulo": "Capítulo 2. Prácticas profesionales",
+   "texto": "Las prácticas pueden ser pagadas. Quien ya trabaja en un área relacionada con su carrera puede pedir que su empleo se reconozca como prácticas, si tiene al menos seis meses de antigüedad.",
+   "ancla": "art-2-2",
+   "seccion": "Artículo 2.2"
+  },
+  {
+   "id": "titulacion-servicio-3-1",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Requisito de inglés",
+   "capitulo": "Capítulo 3. Idioma",
+   "texto": "Para titularse hay que demostrar un nivel B2 de inglés. Se acepta un examen TOEFL iBT de 80 puntos o más, un IELTS de 6.0 o más, o aprobar el nivel 6 del Centro de Idiomas. Los exámenes externos no deben tener más de dos años.",
+   "ancla": "art-3-1",
+   "seccion": "Artículo 3.1"
+  },
+  {
+   "id": "titulacion-servicio-3-2",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Estudiantes con otra lengua",
+   "capitulo": "Capítulo 3. Idioma",
+   "texto": "Quien hable una lengua indígena mexicana puede acreditar con ella el requisito de idioma, mediante una entrevista en el Centro de Idiomas.",
+   "ancla": "art-3-2",
+   "seccion": "Artículo 3.2"
+  },
+  {
+   "id": "titulacion-servicio-4-1",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Requisitos de titulación",
+   "capitulo": "Capítulo 4. Titulación",
+   "texto": "Para obtener el título hay que aprobar todos los créditos del plan de estudios, liberar el servicio social y las prácticas profesionales, cumplir el requisito de idioma del artículo 3.1 y no tener adeudos.",
+   "ancla": "art-4-1",
+   "seccion": "Artículo 4.1"
+  },
+  {
+   "id": "titulacion-servicio-4-2",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Formas de titulación",
+   "capitulo": "Capítulo 4. Titulación",
+   "texto": "Hay cuatro formas de titularse: tesis, proyecto aplicado, examen general de conocimientos y promedio. La titulación por promedio pide un promedio acumulado de 92 o más y no haber reprobado ninguna materia.",
+   "ancla": "art-4-2",
+   "seccion": "Artículo 4.2"
+  },
+  {
+   "id": "titulacion-servicio-4-3",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Costo y tiempo del título",
+   "capitulo": "Capítulo 4. Titulación",
+   "texto": "El trámite del título cuesta 6,400 pesos y tarda alrededor de cuatro meses. La cédula profesional la tramita cada persona por su cuenta.",
+   "ancla": "art-4-3",
+   "seccion": "Artículo 4.3"
+  },
+  {
+   "id": "titulacion-servicio-4-4",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Plazo máximo para terminar la carrera",
+   "capitulo": "Capítulo 4. Titulación",
+   "texto": "La carrera debe terminarse en un máximo de siete años desde la primera inscripción. Las bajas temporales no cuentan para ese plazo.",
+   "ancla": "art-4-4",
+   "seccion": "Artículo 4.4"
+  },
+  {
+   "id": "titulacion-servicio-4-5",
+   "fuenteId": "titulacion-servicio",
+   "titulo": "Mención honorífica",
+   "capitulo": "Capítulo 4. Titulación",
+   "texto": "Recibe mención honorífica quien termine con un promedio acumulado de 95 o más, sin materias reprobadas ni faltas a la integridad académica.",
+   "ancla": "art-4-5",
+   "seccion": "Artículo 4.5"
+  },
+  {
+   "id": "vida-estudiantil-1-1",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Requisitos de intercambio",
+   "capitulo": "Capítulo 1. Intercambio académico",
+   "texto": "Para irse de intercambio hay que haber completado 50 % de los créditos, tener un promedio acumulado de 82 o más y no estar en condición de seguimiento.",
+   "ancla": "art-1-1",
+   "seccion": "Artículo 1.1"
+  },
+  {
+   "id": "vida-estudiantil-1-2",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Costo del intercambio",
+   "capitulo": "Capítulo 1. Intercambio académico",
+   "texto": "Durante el intercambio se paga la colegiatura de la Universidad Tolvanera, no la de la universidad anfitriona. El transporte, el hospedaje y el seguro médico corren por cuenta de cada estudiante. La beca se mantiene durante el intercambio.",
+   "ancla": "art-1-2",
+   "seccion": "Artículo 1.2"
+  },
+  {
+   "id": "vida-estudiantil-1-3",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Solicitud de intercambio",
+   "capitulo": "Capítulo 1. Intercambio académico",
+   "texto": "La solicitud de intercambio se entrega dos semestres antes de la salida, con tres opciones de destino. Se puede hacer intercambio hasta por dos semestres.",
+   "ancla": "art-1-3",
+   "seccion": "Artículo 1.3"
+  },
+  {
+   "id": "vida-estudiantil-2-1",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Constancias e historial académico",
+   "capitulo": "Capítulo 2. Servicios escolares",
+   "texto": "Las constancias de estudios se piden en línea, cuestan 90 pesos y se entregan en dos días hábiles. El historial académico certificado cuesta 280 pesos y tarda cinco días hábiles.",
+   "ancla": "art-2-1",
+   "seccion": "Artículo 2.1"
+  },
+  {
+   "id": "vida-estudiantil-2-2",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Credencial",
+   "capitulo": "Capítulo 2. Servicios escolares",
+   "texto": "La primera credencial es gratuita. Reponer una credencial perdida cuesta 180 pesos y se hace en Servicios Escolares, edificio C, de lunes a viernes de 9:00 a 17:00.",
+   "ancla": "art-2-2",
+   "seccion": "Artículo 2.2"
+  },
+  {
+   "id": "vida-estudiantil-2-3",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Seguro de gastos médicos",
+   "capitulo": "Capítulo 2. Servicios escolares",
+   "texto": "El seguro estudiantil cubre accidentes dentro de la universidad y en los traslados. No cubre enfermedades. Se activa con la credencial en la enfermería del edificio A.",
+   "ancla": "art-2-3",
+   "seccion": "Artículo 2.3"
+  },
+  {
+   "id": "vida-estudiantil-3-1",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Préstamo de libros",
+   "capitulo": "Capítulo 3. Biblioteca y espacios",
+   "texto": "Se pueden pedir hasta seis libros a la vez por 14 días, con dos renovaciones. La multa por retraso es de 10 pesos diarios por libro.",
+   "ancla": "art-3-1",
+   "seccion": "Artículo 3.1"
+  },
+  {
+   "id": "vida-estudiantil-3-2",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Horario de la biblioteca",
+   "capitulo": "Capítulo 3. Biblioteca y espacios",
+   "texto": "La biblioteca abre de lunes a viernes de 7:00 a 22:00 y los sábados de 9:00 a 15:00. En semanas de exámenes finales abre las 24 horas.",
+   "ancla": "art-3-2",
+   "seccion": "Artículo 3.2"
+  },
+  {
+   "id": "vida-estudiantil-3-3",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Estacionamiento",
+   "capitulo": "Capítulo 3. Biblioteca y espacios",
+   "texto": "El permiso de estacionamiento cuesta 1,200 pesos por semestre. Las bicicletas entran gratis y tienen lugar techado junto al edificio B.",
+   "ancla": "art-3-3",
+   "seccion": "Artículo 3.3"
+  },
+  {
+   "id": "vida-estudiantil-4-1",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Atención psicológica",
+   "capitulo": "Capítulo 4. Bienestar",
+   "texto": "Cada estudiante tiene derecho a ocho sesiones gratuitas de atención psicológica por semestre. La cita se pide en línea o en Bienestar Estudiantil y se asigna en un máximo de cinco días hábiles. Las urgencias se atienden el mismo día.",
+   "ancla": "art-4-1",
+   "seccion": "Artículo 4.1"
+  },
+  {
+   "id": "vida-estudiantil-4-2",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Reportar acoso o discriminación",
+   "capitulo": "Capítulo 4. Bienestar",
+   "texto": "El acoso y la discriminación se reportan en la Defensoría Estudiantil, en persona o por el formulario anónimo. La Defensoría responde en 48 horas y puede ordenar medidas de protección mientras investiga.",
+   "ancla": "art-4-2",
+   "seccion": "Artículo 4.2"
+  },
+  {
+   "id": "vida-estudiantil-4-3",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Ajustes por discapacidad",
+   "capitulo": "Capítulo 4. Bienestar",
+   "texto": "Quien viva con una discapacidad puede pedir ajustes razonables, como más tiempo en los exámenes, materiales accesibles o intérprete. La solicitud se hace en Bienestar Estudiantil al inicio del semestre y es confidencial.",
+   "ancla": "art-4-3",
+   "seccion": "Artículo 4.3"
+  },
+  {
+   "id": "vida-estudiantil-4-4",
+   "fuenteId": "vida-estudiantil",
+   "titulo": "Grupos estudiantiles",
+   "capitulo": "Capítulo 4. Bienestar",
+   "texto": "Para crear un grupo estudiantil se necesitan 12 integrantes de al menos dos carreras y un docente que los asesore. El registro se abre las primeras tres semanas de cada semestre.",
+   "ancla": "art-4-4",
+   "seccion": "Artículo 4.4"
+  }
+ ]
+}

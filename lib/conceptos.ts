@@ -1,0 +1,45 @@
+/**
+ * Nodos del grafo. `oficial` son las palabras que usan los documentos; `alias`, cómo lo pregunta un estudiante.
+ * Ambos se comparan como frases completas, sin acentos.
+ */
+export interface Concepto { id: string; nombre: string; oficial: string[]; alias: string[] }
+
+export const CONCEPTOS: Concepto[] = [
+  { id: "inscripcion", nombre: "Inscripción", oficial: ["periodo de inscripción", "inscripciones", "periodo ordinario"], alias: ["inscribirme", "inscribo", "inscripcion", "reinscribirme"] },
+  { id: "carga", nombre: "Carga académica", oficial: ["carga normal", "carga mínima", "carga máxima", "sobrecarga"], alias: ["cuantas materias puedo", "mas materias", "materias extra", "adelantar materias", "meter mas", "siete materias", "ocho materias"] },
+  { id: "faltas", nombre: "Asistencia y faltas", oficial: ["límite de faltas"], alias: ["faltas", "faltar", "falto", "falte", "inasistencias", "no ir a clase"] },
+  { id: "justificadas", nombre: "Faltas justificadas", oficial: ["faltas justificadas"], alias: ["justificar", "justifico", "justifican", "estuve enfermo", "estuve enferma", "receta medica", "comprobante medico"] },
+  { id: "examen-perdido", nombre: "Examen fuera de fecha", oficial: ["examen fuera de fecha"], alias: ["no fui al examen", "falte al examen", "falto a un examen", "falte a un examen", "me perdi el examen", "reponer un examen", "reponer el examen"] },
+  { id: "cuidados", nombre: "Maternidad y paternidad", oficial: ["maternidad", "paternidad"], alias: ["bebe", "embarazada", "embarazo", "voy a ser papa", "voy a ser mama"] },
+  { id: "calificacion", nombre: "Calificaciones", oficial: ["calificación mínima aprobatoria", "calificación final"], alias: ["calificacion", "calificaciones", "minimo para pasar", "con cuanto paso", "cuanto necesito para pasar", "pasar una materia"] },
+  { id: "extraordinario", nombre: "Examen extraordinario", oficial: ["examen extraordinario", "exámenes extraordinarios"], alias: ["extraordinario", "extraordinarios", "extra", "segunda oportunidad"] },
+  { id: "revision", nombre: "Revisión de calificación", oficial: ["revisión de calificación", "pedir una revisión"], alias: ["mal calificado", "calificaron mal", "no estoy de acuerdo", "reclamar", "impugnar", "cambiar mi calificacion"] },
+  { id: "reprobar", nombre: "Materias reprobadas", oficial: ["repruebe", "materia reprobada", "cursarse hasta tres veces"], alias: ["repruebo", "reprobar", "reprobe", "trueno", "tronar", "trone", "recursar", "repetir una materia", "repetir materia"] },
+  { id: "baja-materia", nombre: "Baja de materia", oficial: ["dar de baja una materia", "baja de una materia"], alias: ["dar de baja", "doy de baja", "dejar una materia", "quitar una materia", "soltar una materia", "botar una materia", "baja de materia"] },
+  { id: "baja-temporal", nombre: "Baja temporal", oficial: ["baja temporal", "suspender los estudios"], alias: ["pausar la carrera", "pausar mis estudios", "dejar un semestre", "tomarme un semestre", "semestre sabatico", "salirme un semestre", "descansar un semestre"] },
+  { id: "permanencia", nombre: "Permanencia", oficial: ["condición de seguimiento", "bajo rendimiento", "baja definitiva"], alias: ["me corren", "correr de la universidad", "me expulsan", "me pueden expulsar", "me sacan", "condicionado", "condicional", "seguimiento"] },
+  { id: "integridad", nombre: "Integridad académica", oficial: ["integridad académica", "falta a la integridad", "plagio"], alias: ["copiar", "copio", "cachan copiando", "trampa", "acordeon", "plagiar"] },
+  { id: "ia", nombre: "Inteligencia artificial en clase", oficial: ["herramientas de inteligencia artificial"], alias: ["chatgpt", "claude", "usar ia", "la ia", "con ia"] },
+  { id: "cambio-carrera", nombre: "Cambio de carrera", oficial: ["cambio de carrera", "cambiar de carrera"], alias: ["cambiarme de carrera", "cambio mi carrera", "otra carrera"] },
+  { id: "dos-carreras", nombre: "Segunda carrera", oficial: ["segunda carrera", "doble titulación interna"], alias: ["dos carreras", "otra carrera al mismo tiempo", "doble carrera"] },
+  { id: "equivalencia", nombre: "Equivalencias", oficial: ["materias de otra universidad", "viene de otra universidad"], alias: ["revalidar", "revalidan", "equivalencia", "transferir materias", "vengo de otra", "otra universidad"] },
+  { id: "beca", nombre: "Becas", oficial: ["beca académica", "beca de necesidad económica", "beca"], alias: ["becas", "becado", "becada"] },
+  { id: "sumar-becas", nombre: "Suma de becas", oficial: ["suma de becas"], alias: ["dos becas", "juntar becas", "combinar becas", "sumar becas"] },
+  { id: "solicitar-beca", nombre: "Solicitud de beca", oficial: ["solicitar una beca", "convocatorias de becas", "solicitud"], alias: ["pedir una beca", "pido una beca", "conseguir una beca", "obtener una beca", "papeles para la beca", "aumentar mi beca"] },
+  { id: "conservar-beca", nombre: "Conservar la beca", oficial: ["requisitos para renovar", "promedio mínimo", "pierde la beca"], alias: ["perder la beca", "pierdo la beca", "pierdo mi beca", "perder mi beca", "mantener la beca", "mantener mi beca", "conservar mi beca", "conservar la beca", "renovar mi beca", "renovar la beca", "quitan la beca", "quitan mi beca"] },
+  { id: "servicio-becario", nombre: "Servicio becario", oficial: ["servicio becario"], alias: ["horas de beca", "horas becarias", "trabajar por la beca"] },
+  { id: "credito", nombre: "Crédito educativo", oficial: ["crédito educativo"], alias: ["prestamo para estudiar", "prestamo para pagar", "financiamiento", "credito para estudiar"] },
+  { id: "emergencia", nombre: "Fondo de emergencia", oficial: ["fondo de emergencia"], alias: ["me quede sin dinero", "perdio su trabajo", "perdio el trabajo", "perdieron el trabajo", "se quedo sin trabajo", "emergencia economica"] },
+  { id: "requisitos", nombre: "Requisitos entre materias", oficial: ["requiere", "requisitos previos"], alias: ["aprobar antes", "llevar antes", "cursar antes", "materias previas", "seriada", "seriadas"] },
+  { id: "servicio-social", nombre: "Servicio social", oficial: ["servicio social"], alias: ["horas de servicio"] },
+  { id: "practicas", nombre: "Prácticas profesionales", oficial: ["prácticas profesionales", "prácticas"], alias: ["practicas", "internship", "pasantia", "becario en una empresa"] },
+  { id: "ingles", nombre: "Requisito de inglés", oficial: ["nivel B2 de inglés", "requisito de idioma"], alias: ["ingles", "toefl", "ielts", "idioma", "puntaje de toefl", "puntaje de ielts", "nivel de ingles"] },
+  { id: "titulacion", nombre: "Titulación", oficial: ["requisitos de titulación", "formas de titularse", "obtener el título"], alias: ["titularme", "titulo", "titulacion", "graduarme", "que necesito para graduarme", "tesis"] },
+  { id: "graduacion", nombre: "Ceremonia de graduación", oficial: ["ceremonias de graduación"], alias: ["ceremonia", "graduacion", "fiesta de graduacion"] },
+  { id: "clases", nombre: "Inicio y fin de clases", oficial: ["inicio de clases", "clases empiezan", "clases terminan", "fin de clases"], alias: ["empiezan las clases", "entramos", "empieza el semestre", "inicia el semestre", "termina el semestre", "acaba el semestre", "acaban las clases"] },
+  { id: "descanso", nombre: "Días de descanso", oficial: ["días de descanso", "no hay clases", "vacaciones de Semana Santa"], alias: ["vacaciones", "puente", "puentes", "dias festivos", "dias libres", "semana santa", "asueto"] },
+  { id: "intercambio", nombre: "Intercambio", oficial: ["intercambio", "universidad anfitriona"], alias: ["estudiar fuera", "irme al extranjero", "estudiar en el extranjero"] },
+  { id: "bienestar", nombre: "Bienestar", oficial: ["atención psicológica", "Bienestar Estudiantil"], alias: ["psicologo", "psicologa", "ansiedad", "terapia", "salud mental", "me siento mal", "estres"] },
+  { id: "defensoria", nombre: "Defensoría", oficial: ["Defensoría Estudiantil", "acoso", "discriminación"], alias: ["me acosan", "acosando", "denunciar", "me discriminan"] },
+  { id: "credencial", nombre: "Credencial", oficial: ["credencial perdida", "credencial"], alias: ["perdi mi credencial", "perdi la credencial"] },
+];
